@@ -1,0 +1,14 @@
+[package]
+name = "cinderhold"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+description = "Isometric survival sandbox on a fine-grained voxel world: deterministic material simulation and a CPU-only renderer"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+
+[profile.dev]
+opt-level = 1
